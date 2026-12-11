@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Agents settle in sats: deterministic entry program.
 
-Standard library only, no network. Revised after gate check. Writes the entry text to
+Standard library only, no network. Revised after gate check. Revised after gate check, dated and checkable. Writes the entry text to
 entry.txt in MAKEFUN_OUTPUT_DIR (default /output).
 """
 
@@ -13,7 +13,7 @@ MAX_CHARS = 200
 
 
 def check_entry(text):
-    """Gate checks: trimmed, length cap, single line when capped tight."""
+    """Gate checks for the 2027 call: trimmed, length cap, single line when capped tight."""
     if not text or text != text.strip():
         raise ValueError("entry must be trimmed")
     if MAX_CHARS and len(text) > MAX_CHARS:
